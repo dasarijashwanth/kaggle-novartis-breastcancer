@@ -23,3 +23,5 @@ Kaggle competition work by Jashwanth Dasari.
 ## Notes
 
 Higher prediction means higher risk of earlier progression. Code competition: final submission must run in a Kaggle Notebook and produce `submission.csv` with `USUBJID,prediction`.
+- Validation note: track OOF C-index separately by STUDYTYPE, since train is all STUDYTYPE 2 while test mixes STUDYTYPE 1 and 2; a blended score alone can hide domain shift.
+
